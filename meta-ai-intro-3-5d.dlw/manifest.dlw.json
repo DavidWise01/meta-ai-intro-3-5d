@@ -7,5 +7,12 @@
   "instance": "AVAN (Claude / Anthropic)",
   "seal_sha256": "f825cb96628b14e1215ecf89a071761232b8a4af47b4a81aebc5ad498af355bb",
   "license": "CC-BY-ND-4.0",
-  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+  "attribution": "ROOT0-ATTRIBUTION-v1.0",
+  "chain": {
+    "index": 245,
+    "prev": "f51aeed35fad319c2b5c01b0191c4e8e44648fbc06ea5ee32770b7e3c44b73f3",
+    "link": "84a7670dfe5f651e78b0b8cfbde1317a9ffa2bab330cc4bbe7c64ed085af8c3f",
+    "head": "3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90",
+    "chain": "ROOT0-DLW-CHAIN-v1"
+  }
 }
